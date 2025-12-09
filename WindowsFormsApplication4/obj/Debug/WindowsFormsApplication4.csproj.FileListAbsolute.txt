@@ -1,0 +1,36 @@
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.exe
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.pdb
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csprojResolveAssemblyReference.cache
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form1.resources
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form2.resources
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form3.resources
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Properties.Resources.resources
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csproj.GenerateResource.Cache
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.exe
+Z:\ИСПб-034\Колбнева\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.pdb
+Z:\ИСПб-033\Моделирование и анализ ПО\Гарева Милана\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.exe
+Z:\ИСПб-033\Моделирование и анализ ПО\Гарева Милана\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.pdb
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form1.resources
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form2.resources
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form3.resources
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Properties.Resources.resources
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csproj.GenerateResource.cache
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.exe
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.pdb
+E:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.exe.config
+E:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.exe
+E:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.pdb
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csproj.AssemblyReference.cache
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.exe.config
+E:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csproj.CoreCompileInputs.cache
+D:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.exe.config
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.exe
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.pdb
+D:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.exe
+D:\WindowsFormsApplication4\bin\Debug\WindowsFormsApplication4.pdb
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csprojResolveAssemblyReference.cache
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form1.resources
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form2.resources
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Form3.resources
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.Properties.Resources.resources
+D:\WindowsFormsApplication4\obj\Debug\WindowsFormsApplication4.csproj.GenerateResource.Cache
