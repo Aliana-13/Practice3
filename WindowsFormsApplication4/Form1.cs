@@ -43,6 +43,7 @@ namespace WindowsFormsApplication4
             }
         }
         string login = "1234";
-        string password = "1";
+        string password = "2025";
     }
+
 }
